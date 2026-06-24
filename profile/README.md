@@ -1,12 +1,11 @@
-## Hi there 👋
+# Miraset Network
 
-<!--
+##### Distributed compute network
 
-**Here are some ideas to get you started:**
+![Preview](./assets/Gemini_Generated_Image_d0mex8d0mex8d0me.png)
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Whitepaper
+Extended version can be find here -> [White paper](https://github.com/miraset/miraset-chain/blob/main/docs/whitepaper/WHITEPAPER_EXTENDED.md).
+
+## Released 
+2026 
